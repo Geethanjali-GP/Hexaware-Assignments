@@ -69,7 +69,7 @@ BEGIN CATCH
     PRINT 'Expected failure 4 - NULL product name: ' + ERROR_MESSAGE();
 END CATCH;
 
--- Update supplier phone number: show before and after.
+-- Updating supplier phone number: show before and after.
 SELECT SupplierID, SupplierName, Phone
 FROM dbo.Supplier
 WHERE SupplierID = 1;
@@ -82,7 +82,7 @@ SELECT SupplierID, SupplierName, Phone
 FROM dbo.Supplier
 WHERE SupplierID = 1;
 
--- Delete discontinued SKUs: show before and after.
+-- Deleting discontinued SKUs: show before and after.
 SELECT ProductID, SKU, ProductName, IsDiscontinued
 FROM dbo.Product
 WHERE IsDiscontinued = 1;
@@ -94,7 +94,7 @@ SELECT ProductID, SKU, ProductName, IsDiscontinued
 FROM dbo.Product
 WHERE IsDiscontinued = 1;
 
--- Confirm that each main table has at least 10 inserted rows before discontinued deletion.
+-- Confirming that each main table has at least 10 inserted rows before discontinued deletion.
 SELECT 'Category' AS TableName, COUNT(*) AS TotalRows FROM dbo.Category
 UNION ALL SELECT 'Supplier', COUNT(*) FROM dbo.Supplier
 UNION ALL SELECT 'Warehouse', COUNT(*) FROM dbo.Warehouse
