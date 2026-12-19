@@ -1,5 +1,4 @@
 -- Day 5 Set 2: Bank Branch Accounts and Customer Activity
--- Run in SQL Server Management Studio (SSMS).
 
 IF DB_ID('BankBranchDB') IS NULL
     CREATE DATABASE BankBranchDB;
@@ -7,7 +6,7 @@ GO
 USE BankBranchDB;
 GO
 
--- Drop child tables first so the script can be rerun.
+-- Droping child tables first so the script can be rerun.
 DROP TABLE IF EXISTS dbo.Transactions;
 DROP TABLE IF EXISTS dbo.CustomerAccounts;
 DROP TABLE IF EXISTS dbo.Accounts;
@@ -65,7 +64,7 @@ CREATE TABLE dbo.Accounts (
         ON UPDATE CASCADE ON DELETE NO ACTION
 );
 
--- Link table supports single-holder and joint accounts.
+-- Linking table supports single-holder and joint accounts.
 -- Composite primary key prevents the same customer being linked twice to one account.
 CREATE TABLE dbo.CustomerAccounts (
     CustomerID INT NOT NULL,
