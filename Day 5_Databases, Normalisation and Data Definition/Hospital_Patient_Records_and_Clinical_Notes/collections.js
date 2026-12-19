@@ -1,5 +1,5 @@
 // Day 5 Set 3: Clinical Notes with variable document structures.
-// Run in MongoDB Compass Playground or mongosh.
+
 
 use('HospitalRecordsDB');
 
