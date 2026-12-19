@@ -1,5 +1,5 @@
 -- Day 5 Set 1: Retail Inventory and Product Reviews
--- SQL Server schema (run this file in SSMS)
+-- SQL Server schema 
 
 IF DB_ID('RetailInventoryDB') IS NULL
     CREATE DATABASE RetailInventoryDB;
@@ -8,7 +8,7 @@ GO
 USE RetailInventoryDB;
 GO
 
--- Drop child tables first so the script can be rerun.
+-- Dropping child tables first so the script can be rerun.
 DROP TABLE IF EXISTS dbo.Inventory;
 DROP TABLE IF EXISTS dbo.Product;
 DROP TABLE IF EXISTS dbo.Warehouse;
