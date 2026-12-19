@@ -1,5 +1,5 @@
 // Day 5 Set 1: MongoDB Product Reviews
-// Run this script in MongoDB Compass Playground or mongosh.
+
 
 use('RetailInventoryDB');
 
@@ -34,17 +34,17 @@ db.reviews.insertMany([
   { productSKU: 'SKU010', customerName: 'Jaya', rating: NumberInt(5), reviewText: 'Kids enjoyed it', reviewDate: ISODate('2026-01-10') }
 ]);
 
-// Find all reviews for a product.
+// Finding all reviews for a product.
 db.reviews.find({ productSKU: 'SKU001' });
 
-// Update one review.
+// Updating one review.
 db.reviews.updateOne(
   { productSKU: 'SKU005', customerName: 'Ezhil' },
   { $set: { reviewText: 'Comfort is good after use', rating: NumberInt(4) } }
 );
 
-// Delete one review.
+// Deleting one review.
 db.reviews.deleteOne({ productSKU: 'SKU009', customerName: 'Imran' });
 
-// Display remaining reviews.
+// Displaying remaining reviews.
 db.reviews.find({});
